@@ -15,7 +15,7 @@
 **OSE2** uses **Rust**, alongwith the [*wgpu*](https://wgpu.rs/) and [*egui*](https://www.egui.rs/) libraries to name a few.   
 **OSE2** is also designed to be as **Data Driven** as possible, using **XML** and **CSV** extensivly.
 
-Game and mod scripting is done entirely by `.mml` scripts. F
+Game and mod scripting is done entirely by `.mml` scripts. For more information on `.mml` scripts, go [here](https://github.com/MilkToastTaco/MilkToastTaco/blob/main/MODDING.md#mml-runtime).
 
 
 > [!NOTE]
